@@ -1,3 +1,3 @@
 # ritmo
 led engine
-Track BPM and metadata provided by GetSongBPM.com.
+led engine Track BPM and metadata provided by [GetSongBPM.com](https://getsongbpm.com).
